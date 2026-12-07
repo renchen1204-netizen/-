@@ -1,0 +1,13 @@
+build/
+target/
+out/
+.idea/
+.vscode/
+*.iml
+*.class
+*.jar
+.env*
+*.properties
+*.csv
+*.log
+.DS_Store
